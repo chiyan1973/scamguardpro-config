@@ -1,0 +1,1 @@
+# scamguardpro-config
