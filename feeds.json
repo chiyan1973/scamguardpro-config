@@ -1,152 +1,37 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "last_updated": "2026-04-13",
-  "note": "Edit this file to update feeds without releasing a new app version. Set active:false to disable a feed.",
+  "note": "Edit active:false to disable a broken feed. Add new sources without an app update.",
   "regions": {
     "us": [
-      {
-        "name": "FTC Consumer Alerts",
-        "url": "https://consumer.ftc.gov/consumer-alerts/rss",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "FBI IC3 Alerts",
-        "url": "https://www.ic3.gov/Media/RSS",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "BBB Scam Tracker",
-        "url": "https://www.bbb.org/search?type=scamtracker&rss=1",
-        "active": true,
-        "category": "Consumer",
-        "language": "en"
-      },
-      {
-        "name": "AARP Fraud Watch",
-        "url": "https://www.aarp.org/money/scams-fraud/rss.html",
-        "active": false,
-        "category": "Consumer",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ],
     "ca": [
-      {
-        "name": "Canadian Anti-Fraud Centre",
-        "url": "https://www.antifraudcentre-centreantifraude.ca/index-eng.htm",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "BBB Canada",
-        "url": "https://www.bbb.org/ca/rss",
-        "active": true,
-        "category": "Consumer",
-        "language": "en"
-      },
-      {
-        "name": "FTC Consumer Alerts",
-        "url": "https://consumer.ftc.gov/consumer-alerts/rss",
-        "active": true,
-        "category": "Global",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ],
     "gb": [
-      {
-        "name": "Action Fraud UK",
-        "url": "https://www.actionfraud.police.uk/rss-feed",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "Which? Scam Alerts",
-        "url": "https://www.which.co.uk/news/scams/rss",
-        "active": true,
-        "category": "Consumer",
-        "language": "en"
-      },
-      {
-        "name": "FCA Consumer Alerts",
-        "url": "https://www.fca.org.uk/rss/news",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ],
     "in": [
-      {
-        "name": "Cyber Crime India",
-        "url": "https://cybercrime.gov.in/rss",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "RBI Consumer Alerts",
-        "url": "https://www.rbi.org.in/Scripts/Rss.aspx",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "FTC Consumer Alerts",
-        "url": "https://consumer.ftc.gov/consumer-alerts/rss",
-        "active": true,
-        "category": "Global",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ],
     "es": [
-      {
-        "name": "INCIBE Spain",
-        "url": "https://www.incibe.es/rss.xml",
-        "active": true,
-        "category": "Government",
-        "language": "es"
-      },
-      {
-        "name": "OSI Seguridad",
-        "url": "https://www.osi.es/es/rss.xml",
-        "active": true,
-        "category": "Consumer",
-        "language": "es"
-      },
-      {
-        "name": "FTC Consumer Alerts",
-        "url": "https://consumer.ftc.gov/consumer-alerts/rss",
-        "active": true,
-        "category": "Global",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ],
     "global": [
-      {
-        "name": "FTC Consumer Alerts",
-        "url": "https://consumer.ftc.gov/consumer-alerts/rss",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "FBI IC3 Alerts",
-        "url": "https://www.ic3.gov/Media/RSS",
-        "active": true,
-        "category": "Government",
-        "language": "en"
-      },
-      {
-        "name": "BBB Scam Tracker",
-        "url": "https://www.bbb.org/search?type=scamtracker&rss=1",
-        "active": true,
-        "category": "Consumer",
-        "language": "en"
-      }
+      {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/consumer-alerts/rss", "active": true, "category": "Government", "language": "en"},
+      {"name": "AARP Fraud Watch", "url": "https://www.aarp.org/money/scams-fraud/rss.html", "active": true, "category": "Consumer", "language": "en"},
+      {"name": "Scamwatch Global", "url": "https://www.scamwatch.gov.au/rss.xml", "active": true, "category": "Consumer", "language": "en"}
     ]
   }
 }
